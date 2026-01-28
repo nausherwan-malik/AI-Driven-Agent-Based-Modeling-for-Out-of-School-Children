@@ -256,7 +256,7 @@ def generate_synthetic(
             prob *= 0.5
 
         if "route_unsafe" in cats:
-            prob *= 0.5
+            prob = max(prob - 0.5, 0.0)
 
         if "distance_tail" in cats:
             if base_row["min_distance"] >= high_dist_thr or base_row["min_time"] >= high_time_thr:
@@ -445,4 +445,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
