@@ -1,0 +1,3137 @@
+[
+  {
+    "synthetic_hh_id": 9001,
+    "base_hh_id": 2112.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 25.0
+      },
+      "max_distance": {
+        "old": 0.0,
+        "new": 1.5
+      },
+      "max_time": {
+        "old": 0.0,
+        "new": 25.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9002,
+    "base_hh_id": 5143.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 42500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9003,
+    "base_hh_id": 2133.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 42500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9004,
+    "base_hh_id": 3156.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.09478416796011521
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9005,
+    "base_hh_id": 5155.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 15.36283815876346
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 0.75
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 15.36283815876346
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9006,
+    "base_hh_id": 2154.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 11.050331394003866
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 11.050331394003866
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9007,
+    "base_hh_id": 3136.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.9211954933919038
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9008,
+    "base_hh_id": 2152.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9009,
+    "base_hh_id": 1082.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 42432.01967909929
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9010,
+    "base_hh_id": 4142.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.2534119762442248
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9011,
+    "base_hh_id": 1115.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.3277078550481138
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9012,
+    "base_hh_id": 3130.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 32500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9013,
+    "base_hh_id": 3089.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.75,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 15.0
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9014,
+    "base_hh_id": 4154.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.2361471212890395
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9015,
+    "base_hh_id": 4127.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9016,
+    "base_hh_id": 2149.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.8122503838068444
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 0.8122503838068444
+      },
+      "max_time": {
+        "old": 2.5,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9017,
+    "base_hh_id": 3172.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.43919619613053795
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9018,
+    "base_hh_id": 4140.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 32500.0,
+        "new": 34222.631541040195
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 19.68735993390582
+      },
+      "max_time": {
+        "old": 15.0,
+        "new": 19.68735993390582
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9019,
+    "base_hh_id": 3148.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.25,
+        "new": 1.0969801389829659
+      },
+      "min_time": {
+        "old": 2.5,
+        "new": 4.678520287720329
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 1.0969801389829659
+      },
+      "max_time": {
+        "old": 2.5,
+        "new": 4.678520287720329
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9020,
+    "base_hh_id": 5085.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.36079947375153376
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9021,
+    "base_hh_id": 3130.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9022,
+    "base_hh_id": 3150.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 42500.0,
+        "new": 46522.20413175205
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9023,
+    "base_hh_id": 2118.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 47500.0
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 2.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 4.40815463532184
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 2.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9024,
+    "base_hh_id": 3102.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.25,
+        "new": 5.341769153232214
+      },
+      "min_time": {
+        "old": 2.5,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 5.341769153232214
+      },
+      "max_time": {
+        "old": 2.5,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9025,
+    "base_hh_id": 3145.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.20723849798055644
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9026,
+    "base_hh_id": 1145.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.5313766732448686
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9027,
+    "base_hh_id": 2146.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.75,
+        "new": 4.5
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 5.507519983600579
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 4.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9028,
+    "base_hh_id": 3174.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.5583298295845582
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9029,
+    "base_hh_id": 5121.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9030,
+    "base_hh_id": 4100.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9031,
+    "base_hh_id": 4143.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 42500.0,
+        "new": 42500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9032,
+    "base_hh_id": 2112.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 27500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9033,
+    "base_hh_id": 3095.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.38662473510454665
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9034,
+    "base_hh_id": 4143.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.26727480972358464
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9035,
+    "base_hh_id": 2143.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.8382132011119435
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9036,
+    "base_hh_id": 1080.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9037,
+    "base_hh_id": 5109.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9038,
+    "base_hh_id": 5114.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9039,
+    "base_hh_id": 1133.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 33464.62133744305
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9040,
+    "base_hh_id": 1113.0,
+    "categories": [
+      "route_unsafe",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.4680135261050462
+      },
+      "min_distance": {
+        "old": 3.5,
+        "new": 1.7191223424211035
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 11.955989088637242
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9041,
+    "base_hh_id": 1086.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.14518620300933527
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9042,
+    "base_hh_id": 5156.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9043,
+    "base_hh_id": 4132.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 28021.35643551071
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9044,
+    "base_hh_id": 2135.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 37500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9045,
+    "base_hh_id": 1147.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9046,
+    "base_hh_id": 2154.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9047,
+    "base_hh_id": 3136.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 42500.0,
+        "new": 42500.0
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.3926471762348862
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.3926471762348862
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9048,
+    "base_hh_id": 4134.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 42500.0,
+        "new": 38464.99727819414
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9049,
+    "base_hh_id": 1097.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.6828080922005537
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9050,
+    "base_hh_id": 4147.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9051,
+    "base_hh_id": 5083.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.2926172067032786
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.0,
+        "new": 1.2926172067032786
+      },
+      "max_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9052,
+    "base_hh_id": 3103.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9053,
+    "base_hh_id": 5096.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 22500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9054,
+    "base_hh_id": 3124.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9055,
+    "base_hh_id": 4145.0,
+    "categories": [
+      "distance_tail",
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 32500.0,
+        "new": 47500.0
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.7139853153855555
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9056,
+    "base_hh_id": 4152.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.22884505011748577
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9057,
+    "base_hh_id": 2095.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.38179004459747057
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9058,
+    "base_hh_id": 1148.0,
+    "categories": [
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.41593157150551735
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 8.052319443039742
+      },
+      "max_distance": {
+        "old": 0.0,
+        "new": 1.5
+      },
+      "max_time": {
+        "old": 0.0,
+        "new": 8.052319443039742
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9059,
+    "base_hh_id": 4160.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.4470990453880246
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 15.0
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.4470990453880246
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9060,
+    "base_hh_id": 5117.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 3.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 22.343447520458597
+      },
+      "max_time": {
+        "old": 15.0,
+        "new": 22.343447520458597
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9061,
+    "base_hh_id": 4104.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9062,
+    "base_hh_id": 4148.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.4820444021372838
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.4820444021372838
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9063,
+    "base_hh_id": 4134.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 42500.0,
+        "new": 47500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9064,
+    "base_hh_id": 3135.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 47500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9065,
+    "base_hh_id": 2106.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 32500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9066,
+    "base_hh_id": 2135.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 6.630644704266513
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 10.841042221682748
+      },
+      "max_distance": {
+        "old": 0.0,
+        "new": 6.630644704266513
+      },
+      "max_time": {
+        "old": 0.0,
+        "new": 10.841042221682748
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9067,
+    "base_hh_id": 5128.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.6026632072110707
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9068,
+    "base_hh_id": 5142.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9069,
+    "base_hh_id": 4101.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 11.763838988346562
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9070,
+    "base_hh_id": 3149.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9071,
+    "base_hh_id": 3098.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9072,
+    "base_hh_id": 3027.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.0,
+        "new": 1.5
+      },
+      "max_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9073,
+    "base_hh_id": 2100.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 60000.0,
+        "new": 47500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9074,
+    "base_hh_id": 1128.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.14317182318200739
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9075,
+    "base_hh_id": 5083.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.8116901475030125
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 15.0
+      },
+      "max_distance": {
+        "old": 0.0,
+        "new": 0.8116901475030125
+      },
+      "max_time": {
+        "old": 0.0,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9076,
+    "base_hh_id": 4138.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.0832086349992252
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9077,
+    "base_hh_id": 2138.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 42500.0,
+        "new": 45105.33449012533
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9078,
+    "base_hh_id": 5082.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 3.5,
+        "new": 1.1320970435642055
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9079,
+    "base_hh_id": 5140.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.5692764204088525
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9080,
+    "base_hh_id": 5088.0,
+    "categories": [
+      "distance_tail",
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 32500.0
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 3.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9081,
+    "base_hh_id": 3152.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 32500.0,
+        "new": 22500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9082,
+    "base_hh_id": 5109.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.666771923952143
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9083,
+    "base_hh_id": 5117.0,
+    "categories": [
+      "route_unsafe",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.46356301312582743
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 14.785647290527663
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9084,
+    "base_hh_id": 3152.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9085,
+    "base_hh_id": 1106.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9086,
+    "base_hh_id": 4090.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.75,
+        "new": 3.5
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 9.910782539914132
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 3.5
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 9.910782539914132
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9087,
+    "base_hh_id": 5106.0,
+    "categories": [
+      "income_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 47500.0
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.6548467623917195
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9088,
+    "base_hh_id": 4155.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 27500.0,
+        "new": 35587.82060917448
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9089,
+    "base_hh_id": 4112.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 60000.0,
+        "new": 32500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9090,
+    "base_hh_id": 3102.0,
+    "categories": [
+      "route_unsafe",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.49703502104591785
+      },
+      "min_distance": {
+        "old": 0.25,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 2.5,
+        "new": 11.915888386623102
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 0.75
+      },
+      "max_time": {
+        "old": 2.5,
+        "new": 11.915888386623102
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9091,
+    "base_hh_id": 5130.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 47500.0
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.810809696754946
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 8.63321449378195
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9092,
+    "base_hh_id": 5129.0,
+    "categories": [
+      "income_tail",
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 25035.32842535056
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.2206705691122438
+      },
+      "min_distance": {
+        "old": 3.5,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9093,
+    "base_hh_id": 1145.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 2.5,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9094,
+    "base_hh_id": 5151.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 32685.411416638883
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9095,
+    "base_hh_id": 5147.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 21306.634576155517
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9096,
+    "base_hh_id": 1134.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9097,
+    "base_hh_id": 4102.0,
+    "categories": [
+      "income_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 44833.582249248044
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.7427147981644411
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9098,
+    "base_hh_id": 5155.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 37500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9099,
+    "base_hh_id": 2097.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 56000.0,
+        "new": 27500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9100,
+    "base_hh_id": 5135.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 42500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9101,
+    "base_hh_id": 2085.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 48100.0,
+        "new": 47500.0
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 3.0231440959316918
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.2464523917666686
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 3.0231440959316918
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9102,
+    "base_hh_id": 1124.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 30068.704803614768
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9103,
+    "base_hh_id": 3146.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9104,
+    "base_hh_id": 2129.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9105,
+    "base_hh_id": 1151.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.8221436382876708
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 8.58143491546935
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.8221436382876708
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 8.58143491546935
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9106,
+    "base_hh_id": 5112.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 25771.210276417827
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9107,
+    "base_hh_id": 1154.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 47676.49141565391
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9108,
+    "base_hh_id": 1127.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.6020273998450889
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9109,
+    "base_hh_id": 1083.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 2.5,
+        "new": 1.4297074792131368
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9110,
+    "base_hh_id": 1143.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9111,
+    "base_hh_id": 5144.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9112,
+    "base_hh_id": 4121.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 42500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9113,
+    "base_hh_id": 5086.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 4.574839811421977
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 8.569265771287405
+      },
+      "max_distance": {
+        "old": 4.5,
+        "new": 4.574839811421977
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9114,
+    "base_hh_id": 2116.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9115,
+    "base_hh_id": 2089.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.36074776014474214
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9116,
+    "base_hh_id": 4149.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 32500.0,
+        "new": 47980.28420500314
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 2.6361344258010755
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 6.977148715410237
+      },
+      "max_distance": {
+        "old": 2.5,
+        "new": 2.6361344258010755
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9117,
+    "base_hh_id": 4154.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.1811791799003106
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9118,
+    "base_hh_id": 1094.0,
+    "categories": [
+      "route_unsafe",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.0
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9119,
+    "base_hh_id": 3129.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.25,
+        "new": 1.4903494672946271
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 11.245929478611497
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 1.4903494672946271
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 11.245929478611497
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9120,
+    "base_hh_id": 3100.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 20931.62956911061
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9121,
+    "base_hh_id": 5128.0,
+    "categories": [
+      "route_unsafe",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.2669562715524599
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 24.93077496954854
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 24.93077496954854
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9122,
+    "base_hh_id": 1148.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.2261582420928157
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 8.001992419807292
+      },
+      "max_distance": {
+        "old": 0.0,
+        "new": 1.2261582420928157
+      },
+      "max_time": {
+        "old": 0.0,
+        "new": 8.001992419807292
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9123,
+    "base_hh_id": 2156.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9124,
+    "base_hh_id": 4100.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 3.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.8656766635026845
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 3.5
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 7.8656766635026845
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9125,
+    "base_hh_id": 5132.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 47230.20178378539
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9126,
+    "base_hh_id": 3142.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 31074.108595677182
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9127,
+    "base_hh_id": 1081.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9128,
+    "base_hh_id": 4134.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.4369437820616573
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 9.915620391412876
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.4369437820616573
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 9.915620391412876
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9129,
+    "base_hh_id": 3092.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 2.5
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 6.271938344062362
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 2.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9130,
+    "base_hh_id": 5128.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 47500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9131,
+    "base_hh_id": 1106.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 2.2481954361409935
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 13.427163000674955
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9132,
+    "base_hh_id": 5085.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.1627329809557256
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9133,
+    "base_hh_id": 3154.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.0764069202700783
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 9.841226545461524
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 1.0764069202700783
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 9.841226545461524
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9134,
+    "base_hh_id": 1104.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9135,
+    "base_hh_id": 5107.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.36833136563405466
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9136,
+    "base_hh_id": 4157.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.2699258111859947
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9137,
+    "base_hh_id": 5094.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 47500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9138,
+    "base_hh_id": 4152.0,
+    "categories": [
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.264458198874991
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.1831242824805983
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 12.593971552296306
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9139,
+    "base_hh_id": 1130.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.06492789566395472
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9140,
+    "base_hh_id": 3157.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9141,
+    "base_hh_id": 3102.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 35920.73550154608
+      },
+      "min_distance": {
+        "old": 0.25,
+        "new": 2.0822902398796677
+      },
+      "min_time": {
+        "old": 2.5,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 2.0822902398796677
+      },
+      "max_time": {
+        "old": 2.5,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9142,
+    "base_hh_id": 3099.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.75,
+        "new": 3.5307560286749773
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 10.587341271104979
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 3.5307560286749773
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 10.587341271104979
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9143,
+    "base_hh_id": 5086.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.1243132600966037
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9144,
+    "base_hh_id": 5107.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.34673653429545936
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9145,
+    "base_hh_id": 4087.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.9703766924520392
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 24.524380984125294
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.9703766924520392
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 24.524380984125294
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9146,
+    "base_hh_id": 1128.0,
+    "categories": [
+      "income_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 41583.88328879095
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.2670930140715575
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9147,
+    "base_hh_id": 3133.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 42500.0,
+        "new": 34334.38769451743
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9148,
+    "base_hh_id": 5109.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9149,
+    "base_hh_id": 2108.0,
+    "categories": [
+      "distance_tail",
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 47581.691080086995
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.7378187631753117
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 10.530466133214313
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.7378187631753117
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 10.530466133214313
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9150,
+    "base_hh_id": 2088.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 1.5,
+        "new": 3.4126166874618185
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 1.5,
+        "new": 3.4126166874618185
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9151,
+    "base_hh_id": 5081.0,
+    "categories": [
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.5818283453644236
+      },
+      "min_distance": {
+        "old": 3.5,
+        "new": 1.8676015609762275
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 23.956668448460718
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9152,
+    "base_hh_id": 5149.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 3.5,
+        "new": 2.5
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9153,
+    "base_hh_id": 4137.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 2.291086539261562
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 25.316095577029003
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 25.316095577029003
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9154,
+    "base_hh_id": 2153.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 37500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9155,
+    "base_hh_id": 5106.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 35311.28408630134
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9156,
+    "base_hh_id": 1084.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.4336952318829969
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9157,
+    "base_hh_id": 2091.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9158,
+    "base_hh_id": 2104.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.39822719546872454
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9159,
+    "base_hh_id": 5104.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 37500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9160,
+    "base_hh_id": 1135.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.37306544918348045
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9161,
+    "base_hh_id": 2148.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.5572349840378406
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9162,
+    "base_hh_id": 5109.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 10.050700159788551
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9163,
+    "base_hh_id": 2121.0,
+    "categories": [
+      "income_tail",
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 41365.995593233994
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.3095343668730999
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9164,
+    "base_hh_id": 4150.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9165,
+    "base_hh_id": 2159.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.5334412187063677
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9166,
+    "base_hh_id": 5110.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.7227939641454889
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9167,
+    "base_hh_id": 1154.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 1.5,
+        "new": 2.5
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 15.0
+      },
+      "max_time": {
+        "old": 7.5,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9168,
+    "base_hh_id": 2158.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.4920150020599294
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9169,
+    "base_hh_id": 4111.0,
+    "categories": [
+      "income_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 37874.953712360555
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.350053743434973
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9170,
+    "base_hh_id": 3133.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.20930816580561973
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9171,
+    "base_hh_id": 1155.0,
+    "categories": [
+      "route_unsafe",
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 46992.11322129909
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.18261061075550777
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9172,
+    "base_hh_id": 4099.0,
+    "categories": [
+      "distance_tail",
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 34653.04578002404
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 6.707749836829464
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9173,
+    "base_hh_id": 3143.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 47500.0,
+        "new": 41055.041183230394
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9174,
+    "base_hh_id": 1094.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.2545477864271553
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9175,
+    "base_hh_id": 3126.0,
+    "categories": [
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.041329174699822564
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.5
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9176,
+    "base_hh_id": 2098.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 32491.070552574376
+      },
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.7736296930299477
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 10.911455809983678
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9177,
+    "base_hh_id": 2114.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9178,
+    "base_hh_id": 1150.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 42500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9179,
+    "base_hh_id": 5084.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 2.90077009031757
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 5.006912514112433
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9180,
+    "base_hh_id": 2151.0,
+    "categories": [
+      "income_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 42500.0
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.5663085515418566
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9181,
+    "base_hh_id": 5120.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 39113.19579780711
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9182,
+    "base_hh_id": 3135.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.24867290559347882
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9183,
+    "base_hh_id": 4139.0,
+    "categories": [
+      "income_tail",
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 32500.0,
+        "new": 37500.0
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.1694285178750379
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 5.222266583305385
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.1694285178750379
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9184,
+    "base_hh_id": 5140.0,
+    "categories": [
+      "income_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 37500.0,
+        "new": 46921.689057872856
+      },
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.37016216804825625
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9185,
+    "base_hh_id": 3093.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 32500.0,
+        "new": 45477.476459200654
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9186,
+    "base_hh_id": 3154.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.25,
+        "new": 0.75
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9187,
+    "base_hh_id": 3089.0,
+    "categories": [
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.18229890475958513
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 1.8140783903400661
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.5
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 1.8140783903400661
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9188,
+    "base_hh_id": 1095.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 4.5,
+        "new": 0.75
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 6.162505022049802
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9189,
+    "base_hh_id": 1082.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.0,
+        "new": 1.6058932862195676
+      },
+      "min_time": {
+        "old": 0.0,
+        "new": 15.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9190,
+    "base_hh_id": 3118.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.30472445980612656
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9191,
+    "base_hh_id": 4143.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9192,
+    "base_hh_id": 4125.0,
+    "categories": [
+      "distance_tail",
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.23787267822542518
+      },
+      "min_distance": {
+        "old": 0.75,
+        "new": 2.3831402741584156
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 12.349407042963467
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9193,
+    "base_hh_id": 1109.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 32500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9194,
+    "base_hh_id": 2095.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.37435769478097786
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9195,
+    "base_hh_id": 1155.0,
+    "categories": [
+      "route_unsafe"
+    ],
+    "modified_fields": {
+      "route_safe": {
+        "old": 1.0,
+        "new": 0.29977200654428604
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9196,
+    "base_hh_id": 1121.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 3.5,
+        "new": 1.5
+      },
+      "min_time": {
+        "old": 15.0,
+        "new": 8.762113894413584
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9197,
+    "base_hh_id": 3113.0,
+    "categories": [
+      "income_tail"
+    ],
+    "modified_fields": {
+      "monthly_income": {
+        "old": 55000.0,
+        "new": 42500.0
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9198,
+    "base_hh_id": 2119.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 0.75,
+        "new": 2.217368907144266
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 5.345026953662295
+      },
+      "max_distance": {
+        "old": 0.75,
+        "new": 2.217368907144266
+      }
+    }
+  },
+  {
+    "synthetic_hh_id": 9199,
+    "base_hh_id": 4115.0,
+    "categories": [],
+    "modified_fields": {}
+  },
+  {
+    "synthetic_hh_id": 9200,
+    "base_hh_id": 1145.0,
+    "categories": [
+      "distance_tail"
+    ],
+    "modified_fields": {
+      "min_distance": {
+        "old": 2.5,
+        "new": 1.1842709050843332
+      },
+      "min_time": {
+        "old": 7.5,
+        "new": 7.5
+      }
+    }
+  }
+]

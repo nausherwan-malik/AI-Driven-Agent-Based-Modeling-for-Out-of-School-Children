@@ -1,0 +1,34 @@
+{
+    "raw": {
+        "urban_count": 400,
+        "rural_count": 400,
+        "income_overall": {
+            "mean": 45542.51063968581,
+            "median": 42500.0,
+            "min": 2500.0,
+            "max": 167500.0
+        },
+        "income_urban": {
+            "mean": 48414.90767251076,
+            "median": 47500.0,
+            "min": 2500.0,
+            "max": 120000.0
+        },
+        "income_rural": {
+            "mean": 42670.11360686086,
+            "median": 37500.0,
+            "min": 7500.0,
+            "max": 167500.0
+        },
+        "route_safety_rate": 1.0,
+        "school_facilities": {
+            "mean": 2.0307500000000003,
+            "median": 1.9,
+            "min": 0.0,
+            "max": 5.0
+        },
+        "missing_distance_count": 0,
+        "missing_time_count": 0
+    },
+    "normalised": {}
+}

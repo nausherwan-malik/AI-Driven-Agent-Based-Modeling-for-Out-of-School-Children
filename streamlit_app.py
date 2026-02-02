@@ -336,7 +336,7 @@ class HistoryItem:
     features: Dict[str, float]
 
 def child_defaults() -> Dict:
-    return {"gender": 1, "travel_mode": 0, "route_safe": 1, "distance": 1.0, "time": 10.0, "facilities": []}
+    return {"gender": 1, "travel_mode": 0, "route_safe": 1, "distance": 1.0, "time": 2.0, "facilities": []}
 
 def compute_school_facility_score(children: List[Dict]) -> float:
     if not children: return 0.0
@@ -370,14 +370,14 @@ def compute_school_facility_score(children: List[Dict]) -> float:
 
 def aggregate_children(children: List[Dict]) -> Dict:
     if not children:
-        return {"travel_mode": 0, "route_safe": 1, "min_distance": 0.0, "max_distance": 0.0, 
+        return {"travel_mode": 0, "route_safe": 1.0, "min_distance": 0.0, "max_distance": 0.0, 
                 "min_time": 0.0, "max_time": 0.0, "school_facilities": 0.0}
     
     t_modes = [c.get("travel_mode", 0) for c in children]
     travel_mode = Counter(t_modes).most_common(1)[0][0] if t_modes else 0
     
-    route_safes = [c.get("route_safe", 1) for c in children]
-    route_safe = min(route_safes) if route_safes else 1
+    route_safes = [float(c.get("route_safe", 1)) for c in children]
+    route_safe = float(np.mean(route_safes)) if route_safes else 1.0
     
     dists = [c.get("distance", 0.0) for c in children]
     times = [c.get("time", 0.0) for c in children]
@@ -483,7 +483,7 @@ def main():
             with c4:
                 dist_val = st.number_input("Distance to school (km)", 0.0, 200.0, float(c.get("distance", 1.0)), step=0.5, key=f"d{idx}")
             with c5:
-                time_val = st.number_input("Travel time (minutes)", 0.0, 240.0, float(c.get("time", 10.0)), step=1.0, key=f"tm{idx}")
+                time_val = st.number_input("Travel time (minutes)", 0.0, 240.0, float(c.get("time", 2.0)), step=1.0, key=f"tm{idx}")
             
             # FIXED: Added Facilities Multiselect
             # Convert any stored keys back to labels for display; unknowns are dropped
@@ -550,7 +550,7 @@ def main():
 
     # Aggregated Metrics Display
     disp_income = display_income
-    disp_safe = "Safe" if agg['route_safe'] == 1 else "Unsafe"
+    disp_safe = f"{agg['route_safe']:.0%}"
     disp_travel = TRAVEL_MODE_MAP.get(agg['travel_mode'], "Unknown")
     disp_score = f"{agg['school_facilities']:.1f} / 5.0"
     disp_time = f"{agg['min_time']:.0f} - {agg['max_time']:.0f}"
@@ -562,7 +562,7 @@ def main():
             col.markdown(f"""<div class="metric-container"><div class="metric-value">{val}</div><div class="metric-title">{label}</div></div>""", unsafe_allow_html=True)
 
         render_metric(m1, disp_income, "Monthly Income")
-        render_metric(m2, disp_safe, "Route Safety")
+        render_metric(m2, disp_safe, "Route Safety (Safe %)")
         render_metric(m3, disp_travel, "Pref. Travel Mode")
         render_metric(m4, disp_score, "Facility Score")
         render_metric(m5, disp_time, "Time (min)")

@@ -105,6 +105,26 @@ def sample_tail(values, tail, n, use_gmm, comps, rng):
 
     return s
 
+def sample_route_safety(
+    n: int,
+    rng: np.random.RandomState,
+    mu: float = 0.4,
+    sigma: float = 0.2,
+    skew_prob: float = 0.25,
+    skew_min: float = 0.4,
+    skew_max: float = 0.9,
+):
+    """Normal base with a mild left-tail skew (downscales a subset)."""
+    if n <= 0:
+        return np.array([])
+    safety = rng.normal(mu, sigma, n)
+    safety = np.clip(safety, 0.0, 1.0)
+    if skew_prob > 0:
+        mask = rng.rand(n) < skew_prob
+        if mask.any():
+            safety[mask] *= rng.uniform(skew_min, skew_max, size=mask.sum())
+    return np.clip(safety, 0.0, 1.0)
+
 # CATEGORY ASSIGNMENT
 def assign_categories(n_total, n_income_tail, n_route_unsafe, n_distance_tail, rng):
     labels = (["income_tail"] * n_income_tail +
@@ -180,9 +200,11 @@ def generate_synthetic(
                                  use_gmm=use_gmm, comps=gmm_components, rng=rng)
     time_tail_s    = sample_tail(time_vals,   "upper", sum("distance_tail" in c for c in categories),
                                  use_gmm=use_gmm, comps=gmm_components, rng=rng)
+    route_safety_s = sample_route_safety(sum("route_unsafe" in c for c in categories), rng=rng)
 
     idx_income = 0
     idx_dist   = 0
+    idx_route  = 0
 
     synthetic_x_rows = []
     synthetic_ae_rows = []
@@ -219,8 +241,10 @@ def generate_synthetic(
 
         # route safety
         if "route_unsafe" in cats:
-            mods["route_safe"] = {"old": int(base_row["route_safe"]), "new": 0}
-            base_row["route_safe"] = 0
+            new_safe = float(route_safety_s[idx_route])
+            idx_route += 1
+            mods["route_safe"] = {"old": float(base_row["route_safe"]), "new": new_safe}
+            base_row["route_safe"] = new_safe
 
         # distance + time
         if "distance_tail" in cats:
@@ -256,7 +280,9 @@ def generate_synthetic(
             prob *= 0.5
 
         if "route_unsafe" in cats:
-            prob = max(prob - 0.5, 0.0)
+            if base_row["route_safe"] < 0.7:
+                drop = min(0.5, max(0.0, 0.7 - float(base_row["route_safe"])))
+                prob = max(0.0, prob - drop)
 
         if "distance_tail" in cats:
             if base_row["min_distance"] >= high_dist_thr or base_row["min_time"] >= high_time_thr:
@@ -445,4 +471,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
