@@ -40,6 +40,11 @@ Outputs (written to `--output_dir`):
 - `ae_latent.csv` — Autoencoder latent features (`z1`, `z2`, `z3`).
 - `final_p2_pred.csv` — Final Phase 2 probability per `hh_id`.
 
+## Streamlit App
+`streamlit_app.py` provides the interactive UI. Default per‑child inputs are:
+- Distance to school: **0.50 km**
+- Travel time: **2.00 minutes**
+
 ## Notes
 - `inference_phase2.py` auto‑detects weight type: `.joblib/.pkl` → stacked ensemble with saved normalization; `.pt` → Torch `Phase2Net`.
 - Ensure all weight files exist for the chosen preset; otherwise the pipeline will fail at the missing stage.
