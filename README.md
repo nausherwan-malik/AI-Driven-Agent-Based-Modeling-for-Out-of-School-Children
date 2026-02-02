@@ -45,7 +45,7 @@ Outputs (written to `--output_dir`):
 - Ensure all weight files exist for the chosen preset; otherwise the pipeline will fail at the missing stage.
 
 ## Route Safety Configuration
-Phase 2 training intentionally **excludes** `route_safe` as a feature. The source data contains only `route_safe = 1`, so learning on synthetic `route_safe = 0` examples can create an artificial, overly strong signal and collapse predictions. Instead, route safety is applied post‑hoc at inference:
+ The source data contains only `route_safe = 1`, adding synthetic `route_safe = 0` examples can create an artificial, overly strong signal and collapse predictions. Instead, route safety is applied post‑hoc at inference:
 - If `route_safe == 0`, the final probability is multiplied by **0.8**.
 
 ## Preprocessing
