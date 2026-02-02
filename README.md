@@ -40,14 +40,13 @@ Outputs (written to `--output_dir`):
 - `ae_latent.csv` — Autoencoder latent features (`z1`, `z2`, `z3`).
 - `final_p2_pred.csv` — Final Phase 2 probability per `hh_id`.
 
-## Streamlit App
-`streamlit_app.py` provides the interactive UI. Default per‑child inputs are:
-- Distance to school: **0.50 km**
-- Travel time: **2.00 minutes**
-
 ## Notes
 - `inference_phase2.py` auto‑detects weight type: `.joblib/.pkl` → stacked ensemble with saved normalization; `.pt` → Torch `Phase2Net`.
 - Ensure all weight files exist for the chosen preset; otherwise the pipeline will fail at the missing stage.
+
+## Route Safety Configuration
+Phase 2 training intentionally **excludes** `route_safe` as a feature. The source data contains only `route_safe = 1`, so learning on synthetic `route_safe = 0` examples can create an artificial, overly strong signal and collapse predictions. Instead, route safety is applied post‑hoc at inference:
+- If `route_safe == 0`, the final probability is multiplied by **0.8**.
 
 ## Preprocessing
 `preprocess.py` builds cleaned datasets from raw surveys:
